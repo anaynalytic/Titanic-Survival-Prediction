@@ -1,0 +1,29 @@
+{
+  "features": [
+    "pclass",
+    "sex",
+    "age",
+    "fare"
+  ],
+  "training_rows": 571,
+  "test_rows": 143,
+  "test_accuracy": 0.797,
+  "baseline_accuracy": 0.594,
+  "fare_by_class": {
+    "1": {
+      "p1": 0.0,
+      "median": 69.3,
+      "p99": 512.3292
+    },
+    "2": {
+      "p1": 10.5,
+      "median": 15.0458,
+      "p99": 73.5
+    },
+    "3": {
+      "p1": 2.1667500000000004,
+      "median": 8.05,
+      "p99": 51.31406799999981
+    }
+  }
+}
